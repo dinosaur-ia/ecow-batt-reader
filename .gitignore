@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+output/
+known_batteries.json
+*.log
+.DS_Store
+.env
